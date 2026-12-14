@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To the Boy I Love Most</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: Georgia, serif;
+      color: #f7edf3;
+      background:
+        radial-gradient(ellipse at 15% 20%, #54233f 0%, transparent 40%),
+        radial-gradient(ellipse at 85% 75%, #173c65 0%, transparent 45%),
+        linear-gradient(135deg, #090d20, #151329, #101d38);
+      overflow-x: hidden;
+    }
+
+    .stars {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(2px 2px at 20% 30%, white 50%, transparent),
+        radial-gradient(1px 1px at 70% 20%, white 50%, transparent),
+        radial-gradient(2px 2px at 85% 65%, #a9d9ff 50%, transparent),
+        radial-gradient(1px 1px at 40% 80%, white 50%, transparent);
+      background-size: 250px 250px;
+      opacity: .65;
+      animation: shimmer 5s ease-in-out infinite alternate;
+    }
+
+    @keyframes shimmer {
+      from { opacity: .3; }
+      to { opacity: .8; }
+    }
+
+    main {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .moon {
+      width: 85px;
+      height: 85px;
+      border-radius: 50%;
+      background: #e7f2ff;
+      box-shadow: 0 0 25px #c4e5ff, 0 0 75px #75bfff88;
+      margin-bottom: 42px;
+    }
+
+    .eyebrow {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      letter-spacing: 5px;
+      color: #b9d9fa;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 68px);
+      font-weight: normal;
+      line-height: 1.2;
+      max-width: 850px;
+      text-shadow: 0 0 35px #a8cfff55;
+    }
+
+    .subtitle {
+      max-width: 550px;
+      margin: 25px auto 12px;
+      font-size: clamp(17px, 3vw, 21px);
+      line-height: 1.8;
+      font-style: italic;
+      color: #c8d8ef;
+    }
+
+    .name {
+      margin-top: 20px;
+      font-size: 25px;
+      color: #d99ab4;
+      letter-spacing: 3px;
+    }
+
+    .enter {
+      margin-top: 48px;
+      padding: 15px 34px;
+      border: 1px solid #b7d9ff88;
+      border-radius: 40px;
+      background: #ffffff0c;
+      color: #f8f4fa;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      letter-spacing: 3px;
+      cursor: pointer;
+      transition: .3s;
+    }
+
+    .enter:hover {
+      background: #a8d6ff22;
+      box-shadow: 0 0 30px #a8d6ff55;
+      transform: translateY(-3px);
+    }
+
+    #welcome {
+      display: none;
+      max-width: 650px;
+      margin-top: 45px;
+      padding: 30px;
+      border: 1px solid #b9d9fa44;
+      border-radius: 18px;
+      background: #101b36aa;
+      line-height: 1.9;
+      color: #e5eaf5;
+    }
+
+    #welcome h2 {
+      color: #d99ab4;
+      font-weight: normal;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      margin-top: 65px;
+      color: #a9b8d0;
+      font: 10px Arial, sans-serif;
+      letter-spacing: 3px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="stars"></div>
+
+  <main>
+    <div class="moon"></div>
+
+    <p class="eyebrow">A LITTLE ANNIVERSARY GIFT</p>
+
+    <h1>To the Boy I Love Most</h1>
+
+    <p class="subtitle">
+      Thirty days into a story I hope we never stop writing.
+    </p>
+
+    <p class="name">Zeeshan</p>
+
+    <button class="enter" onclick="openWelcome()">
+      ENTER OUR LITTLE UNIVERSE ✦
+    </button>
+
+    <section id="welcome">
+      <h2>Well, hello you.</h2>
+      <p>
+        I made this little corner of the universe for you.
+        There are things I want you to read, little memories
+        I want you to keep, and so many feelings I've been
+        trying to put into words.
+      </p>
+      <p>So, take your time. This is all yours. ♡</p>
+    </section>
+
+    <footer>MADE WITH LOVE · FOR YOU, ALWAYS</footer>
+  </main>
+
+  <script>
+    function openWelcome() {
+      document.getElementById("welcome").style.display = "block";
+    }
+  </script>
+</body>
+</html>
